@@ -95,6 +95,8 @@ Worker → **Settings** → **Trigger Events** (yoki **Triggers**) → **Add** �
 | Belgi | Yechim |
 |---|---|
 | `/setup` da «Sozlash tugallanmagan» | Ko'rsatilgan kalit yoki `DB` bog'lanishini qo'shing |
+| Kalit qo'shildi, lekin bot uni «ko'rmayapti» | Worker → **Deployments**: eng yangi versiya ishga tushmagan bo'lishi mumkin. Uning **⋯ → Promote version** ni bosing |
+| Telegram tokenini almashtirdingiz | `TELEGRAM_BOT_TOKEN` ni yangilab, `/setup` ni qayta oching |
 | Bot javob bermaydi | `/setup` ni qayta oching; Worker → **Logs** da xatolarni ko'ring |
 | «Bugungi bepul limit tugadi» | Ertagacha kuting (limit Tinch okeani vaqti bilan yarim tunda yangilanadi) |
 | «GEMINI_API_KEY noto'g'ri» | Kalitni tekshiring; Gemini ba'zi davlatlarda ishlamaydi |
