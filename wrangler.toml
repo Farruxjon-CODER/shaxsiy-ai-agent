@@ -1,0 +1,22 @@
+# Ixtiyoriy: buyruq qatoridan joylash uchun (npx wrangler deploy).
+# Brauzer orqali joylasangiz, bu fayl kerak emas.
+name = "shaxsiy-agent"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "DB"
+id = "6e9d977dcfc34198844037639060b5d9"   # agent-db
+
+[triggers]
+crons = ["* * * * *"]
+
+[vars]
+TIMEZONE = "Asia/Tashkent"
+# ALLOWED_USER_ID = "123456789"
+# OWNER_NAME = "Ismingiz"
+
+# Maxfiy kalitlar (faylga yozmang!):
+#   npx wrangler secret put TELEGRAM_BOT_TOKEN
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put TAVILY_API_KEY   (ixtiyoriy)
